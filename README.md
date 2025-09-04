@@ -1,16 +1,12 @@
-## Hi there 👋
+# 😄 teehee
+i am the dew132 :D
+### who tf aye you:
+^ see teehee section
+## about me
+fandoms:
+- oneshot
+- kinitopet
+- phigros
+- vocaloid
 
-<!--
-**iamdew132/iamdew132** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+kasane teto
