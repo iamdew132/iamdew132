@@ -1,12 +1,7 @@
-# 😄 teehee
-i am the dew132 :D
-### who tf aye you:
-^ see teehee section
-## about me
-fandoms:
-- oneshot
-- kinitopet
-- phigros
-- vocaloid
+what are you doing here
 
-kasane teto
+i dont use github very much
+
+[go to my way better site that i update](https://dew132.neocitites.org)
+
+also archived bunch of repos i made 2 years ago (today is 2026apr1)
